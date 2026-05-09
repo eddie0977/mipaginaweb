@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <title>Diego vásquez diseñador</title>
+
+    <!-- Bootstrap -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;500;700&display=swap" rel="stylesheet">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="estilos/estilos.css">
+</head>
+
+<body>
+
+    <!-- NAVBAR -->
+
+    <nav class="navbar navbar-expand-lg navbar-light bg-light fixed-top">
+
+        <div class="container">
+
+            <a class="navbar-brand fw-bold text-info" href="#">
+                DIEGO VASQUEZ
+            </a>
+
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu">
+
+                <span class="navbar-toggler-icon"></span>
+
+            </button>
+
+            <div class="collapse navbar-collapse" id="menu">
+
+                <ul class="navbar-nav ms-auto">
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="#inicio">Inicio</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="#albums">Trabajo</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="#historia">Historia</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="#galeria">Galería</a>
+                    </li>
+
+                </ul>
+
+            </div>
+
+        </div>
+
+    </nav>
+
+    <!-- HERO -->
+
+    <section class="hero text-center" id="inicio">
+
+        <div class="overlay"></div>
+
+        <div class="content">
+
+            <h1>Diego Vásquez</h1>
+
+            <p class="glow-text">
+                Diseñador gráfico multimedia.
+            </p>
+
+            <button class="btn btn-primary btn-lg">
+                Explorar Carrera
+            </button>
+
+        </div>
+
+    </section>
+
+    <!-- HISTORIA -->
+
+    <section class="container py-5" id="historia">
+
+        <h2 class="text-center mb-4 text-primary">
+            Historia
+        </h2>
+
+        <div class="row align-items-center">
+
+            <div class="col-md-6">
+
+                <img src="imagenes/diego.jpg" class="img-fluid rounded" width="400">
+
+            </div>
+
+            <div class="col-md-6">
+
+                <p>
+                    Soy Diego Vásquez, un estudiante de diseño gráfico multimedia, inicié mis estudios en el año 2019, pero por problemas
+                    de salud mental, decidí dejar la universidad en el año 2022, cuando comenzaba a cursar cuarto año, en 2023 retomé la
+                    carrera, por obligación de mi familia, pero aún no me sentía dispuesto. por lo cual terminé dejandola de nuevo meses
+                    despues, desde ese momento no estudié, me centré en mejorar mi sañud mental y física, hasta que mejoré en el año 2024, 
+                    después de rogarle mucho a mi papá, el aceptó pagarme de nuevo la universidad, en 2025 retomé la universidad, y hasta el
+                    momento estoy en proceso de un día convertirme en un excelente diseñador.
+                </p>
+
+                <p>
+                    Espero poder desempeñarme en el area de la ilustración y la publicidad, al igual que en la fotografía, mi sueño es un día
+                    poder tener mi propia imprenta, en la que pueda trabajar con sublición, impresión, diseño de logos, y todo lo que se hacer,
+                    actualmente trabajo en un negocio propio de tejidos mientras estudio.
+                </p>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- ÁLBUMES -->
+
+    <section class="container py-5" id="albums">
+
+        <h2 class="text-center mb-5 text-primary">
+            Mi trabajo
+        </h2>
+
+        <div id="albumCarousel" class="carousel slide" data-bs-ride="carousel">
+
+            <!-- INDICADORES -->
+
+            <div class="carousel-indicators">
+
+                <button type="button" data-bs-target="#albumCarousel" data-bs-slide-to="0" class="active"></button>
+
+                <button type="button" data-bs-target="#albumCarousel" data-bs-slide-to="1"></button>
+
+                <button type="button" data-bs-target="#albumCarousel" data-bs-slide-to="2"></button>
+
+            </div>
+
+            <!-- CONTENIDO -->
+
+            <div class="carousel-inner">
+
+                <!-- ITEM 1 -->
+
+                <div class="carousel-item active">
+
+                    <div class="album-card">
+
+                        <img src="imagenes/llavero.jpg" class="album-img" width="400">
+
+                        <h3>Llaveros tejidos</h3>
+
+                        <p>
+                            Los mas vendidos
+                        </p>
+
+                    </div>
+
+                </div>
+
+                <!-- ITEM 2 -->
+
+                <div class="carousel-item">
+
+                    <div class="album-card">
+
+                        <img src="imagenes/amigurumi.jpg" class="album-img" width="400">
+
+                        <h3>Muñecos</h3>
+
+                        <p>
+                            se venden poco por su alto valor.
+                        </p>
+
+                    </div>
+
+                </div>
+
+                <!-- ITEM 3 -->
+
+                <div class="carousel-item">
+
+                    <div class="album-card">
+
+                        <img src="imagenes/ramo.jpg" class="album-img" width="400">
+
+                        <h3>ramos tejidos</h3>
+
+                        <p>
+                            lo mas vendido para regalar.
+                        </p>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+            <!-- BOTONES -->
+
+            <button class="carousel-control-prev" type="button" data-bs-target="#albumCarousel" data-bs-slide="prev">
+
+                <span class="carousel-control-prev-icon"></span>
+
+            </button>
+
+            <button class="carousel-control-next" type="button" data-bs-target="#albumCarousel" data-bs-slide="next">
+
+                <span class="carousel-control-next-icon"></span>
+
+            </button>
+
+        </div>
+
+    </section>
+
+    <!-- GALERÍA -->
+
+    <section class="container py-5" id="galeria">
+
+        <h2 class="text-center mb-5 text-primary">
+            Galería de ilustraciones
+        </h2>
+
+        <div class="row g-4">
+
+            <div class="col-md-4">
+                <img src="imagenes/afro.jpg" class="img-fluid gallery-img rounded" width="400">
+            </div>
+
+            <div class="col-md-4">
+                <img src="imagenes/carrie.jpg" class="img-fluid gallery-img rounded">
+            </div>
+
+            <div class="col-md-4">
+                <img src="imagenes/dieguin.jpg" class="img-fluid gallery-img rounded">
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- FOOTER -->
+
+    <footer class="text-center p-4 bg-light">
+
+        <p>
+            © 2026 Diego Vásquez 
+        </p>
+
+    </footer>
+
+    <!-- Bootstrap JS -->
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+
+</html>
